@@ -1,0 +1,33 @@
+{
+  "name": "svg-cards-individual",
+  "version": "1.0.0",
+  "description": "Individual optimized SVGs split from SVG-cards",
+  "keywords": [
+    "svg",
+    "cards",
+    "game",
+    "web"
+  ],
+  "homepage": "https://github.com/ajhoddinott/svg-cards-individual",
+  "bugs": {
+    "url": "https://github.com/ajhoddinott/svg-cards-individual/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ajhoddinott/svg-cards-individual.git"
+  },
+  "license": "LGPL-2.1",
+  "author": "Andrew Hoddinott",
+  "files": [
+    "svg/"
+  ],
+  "scripts": {
+    "build": "node scripts/split.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "svg-cards": "^4.0.0"
+  }
+}
